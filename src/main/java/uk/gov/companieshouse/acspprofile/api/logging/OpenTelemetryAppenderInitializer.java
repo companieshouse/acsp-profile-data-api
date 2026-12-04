@@ -1,4 +1,4 @@
-package uk.gov.companieshouse.notificationsender.logging;
+package uk.gov.companieshouse.acspprofile.api.logging;
 
 import io.opentelemetry.api.OpenTelemetry;
 import io.opentelemetry.instrumentation.logback.appender.v1_0.OpenTelemetryAppender;
